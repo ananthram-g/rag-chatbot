@@ -1,0 +1,13 @@
+langchain-core
+langchain-text-splitters
+langchain-community
+unstructured
+chromadb
+sentence-transformers
+rank-bm25
+streamlit
+python-dotenv
+google-generativeai
+langchain-google-genai
+
+langchain-groq
