@@ -1,4 +1,4 @@
-# 🤖 Local RAG Chatbot
+# AI Chatbot
 
 An open-source, local-first **Retrieval-Augmented Generation (RAG)** chatbot built with **LangChain**, **Groq**, and **Streamlit**. 
 
